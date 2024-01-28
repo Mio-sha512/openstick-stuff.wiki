@@ -13,6 +13,7 @@ Once the installation is complete go ahead and restart your computer
 
 Note: There will be a prompt if you want the wired or wireless version of the driver it does not matter what you select
 
+Note: The driver seems to be broken on windows 11 so if you encounter any issues this may be the cause
 
 ### Step 3: Install the Miko service tool
 
