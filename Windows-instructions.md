@@ -49,4 +49,4 @@ Then the Miko service tool and go to the "Flash" tab and then the "emmc block0 f
 After that process is done the stick should auto restart and you can now use adb shell to access debian and "ufi" to configure the wifi (translated from mandarin to the best of my ability)
 
 
-### Step 7: Enjoy
+### Step 7: Profit!?
